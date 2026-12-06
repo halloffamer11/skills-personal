@@ -58,6 +58,10 @@ If no lane reads the page, the fact is "not read".
   beside a converted one.
 - Name the exact variant (size, colour, model year, part number). Many wrong
   answers come from a sibling variant.
+- Read the gallery images and diagrams, not only the page text. Makers often
+  give sizes and claims only there, and a text reader misses them.
+- When a maker prints two units and they disagree, use the maker's primary
+  unit and convert it yourself.
 - Keep empty cells visible.
 
 ## Prices
