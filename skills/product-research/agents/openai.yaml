@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Research"
+  short_description: "Research a purchase from primary sources and keep a record"
+  default_prompt: "Use $product-research to research this product from primary sources, compare the candidates, and record my decision."
